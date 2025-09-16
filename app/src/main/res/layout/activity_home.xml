@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/img_bg_app"
+    tools:context=".ui.home.HomeActivity">
+
+    <!--    imvAppName-->
+    <ImageView
+        android:id="@+id/imvAppName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="-20dp"
+        android:adjustViewBounds="true"
+        android:src="@drawable/img_app_name"
+        app:layout_constraintTop_toBottomOf="@id/layoutActionBar" />
+
+    <!--    layoutActionBar-->
+    <FrameLayout
+        android:id="@+id/layoutActionBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <include
+            android:id="@+id/actionBar"
+            layout="@layout/layout_actionbar" />
+    </FrameLayout>
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:scrollbars="none"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/imvAppName">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvHotViral"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16sp"
+                android:fontFamily="@font/madimi_one_regular"
+                android:text="@string/hot_viral"
+                android:textColor="@color/purple_7C"
+                android:textSize="20sp" />
+
+            <!--            rcvHotViral-->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rcvHotViral"
+                android:layout_width="match_parent"
+                android:layout_height="168dp"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal"
+                android:paddingStart="16dp"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                tools:listitem="@layout/item_hot_viral" />
+
+            <!--            btnFingerPlay-->
+            <FrameLayout
+                android:id="@+id/btnFingerPlay"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="16dp">
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:adjustViewBounds="true"
+                    android:src="@drawable/img_home_1" />
+
+                <!--                tvFinger-->
+                <TextView
+                    android:id="@+id/tvFinger"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:fontFamily="@font/baloo_bhaijaan_regular"
+                    android:gravity="center"
+                    android:text="@string/finger_play"
+                    android:textColor="@color/yellow_DF"
+                    android:textSize="40sp"
+                    android:translationX="2dp"
+                    android:translationY="2dp" />
+
+                <!--                stvFinger-->
+                <com.lovecouple.avatar.maker.core.custom.text.StrokeTextView
+                    android:id="@+id/stvFinger"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:fontFamily="@font/baloo_bhaijaan_regular"
+                    android:gravity="center"
+                    android:text="@string/finger_play"
+                    android:textColor="@color/white"
+                    android:textSize="40sp"
+                    app:strokeColor="@color/yellow_DF"
+                    app:strokeJoinStyle="round"
+                    app:strokeMiter="5dp"
+                    app:strokeWidth="1.5dp" />
+            </FrameLayout>
+
+            <!--            btnFavorite-->
+            <FrameLayout
+                android:id="@+id/btnFavorite"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="8dp">
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:adjustViewBounds="true"
+                    android:src="@drawable/img_home_2" />
+
+                <!--                tvFavorite-->
+                <TextView
+                    android:id="@+id/tvFavorite"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:fontFamily="@font/baloo_bhaijaan_regular"
+                    android:gravity="center"
+                    android:text="@string/favorite"
+                    android:textColor="@color/purple_AD"
+                    android:textSize="40sp"
+                    android:translationX="2dp"
+                    android:translationY="2dp" />
+
+                <!--                stvFavorite-->
+                <com.lovecouple.avatar.maker.core.custom.text.StrokeTextView
+                    android:id="@+id/stvFavorite"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:fontFamily="@font/baloo_bhaijaan_regular"
+                    android:gravity="center"
+                    android:text="@string/favorite"
+                    android:textColor="@color/white"
+                    android:textSize="40sp"
+                    app:strokeColor="@color/purple_AD"
+                    app:strokeJoinStyle="round"
+                    app:strokeMiter="5dp"
+                    app:strokeWidth="1.5dp" />
+            </FrameLayout>
+
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

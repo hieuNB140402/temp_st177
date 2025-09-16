@@ -1,0 +1,126 @@
+<resources>
+    <string name="app_name">Couple Creators &amp; Dress Up</string>
+    <string name="go_to_setting_title">Configurações de permissão</string>
+    <string name="go_to_setting_message">O aplicativo precisa desta permissão</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancelar</string>
+    <string name="settings">Configurações</string>
+    <string name="this_action_can_contain_ads">Esta ação pode conter anúncios</string>
+    <string name="not_select_lang">Por favor, selecione um idioma</string>
+    <string name="next">Próximo</string>
+    <string name="language">Idioma</string>
+
+    <string name="title_1">Interaja com personagens fofos</string>
+    <string name="title_2">Personagens diversos, adoráveis e travessos</string>
+    <string name="title_3">Muitos segredos esperando para você descobrir</string>
+
+    <string name="content_1">Além da sua imaginação</string>
+    <string name="content_2">Escolha o tema que você gosta</string>
+    <string name="content_3">Faça a diferença</string>
+
+    <string name="permission">Permissão</string>
+    <string name="storage">Armazenamento</string>
+    <string name="continue_per">Continuar</string>
+    <string name="notification">Notificação</string>
+    <string name="granted_notification">Permissão de notificação concedida</string>
+    <string name="denied_notification">Permissão de notificação negada</string>
+    <string name="granted_storage">Permissão de armazenamento concedida</string>
+    <string name="denied_storage">Permissão de armazenamento negada</string>
+    <string name="reject_access">Por favor, conceda permissão de armazenamento para usar o aplicativo</string>
+    <string name="allow">Permitir</string>
+    <string name="to_access">para acessar fotos no seu dispositivo</string>
+    <string name="to_access_13">para acessar notificações no seu dispositivo</string>
+
+    <string name="rate_us">Avalie-nos</string>
+    <string name="share_app">Compartilhar App</string>
+    <string name="privacy_policy"><![CDATA[Privacidade e Política]]></string>
+
+    <string name="rate_us_ed">Você já votou!</string>
+    <string name="four_start_title">Nós também te amamos!</string>
+    <string name="zero_star_title">Você gosta do aplicativo?</string>
+    <string name="four_start">Obrigado pelo seu feedback</string>
+    <string name="zero_star">Eu preciso do seu amor</string>
+
+    <string name="one_star_title">O amiguinho me fez chorar</string>
+    <string name="one_star">Vou chorar o dia todo</string>
+
+    <string name="two_star_title">Estou um pouco triste</string>
+    <string name="two_star">Hoje não vou comer arroz</string>
+
+    <string name="three_star_title">Bom trabalho, amiguinho</string>
+    <string name="three_star">Eu sei que você não vai me deixar triste</string>
+
+    <string name="four_star_title">Você é tão bonito</string>
+    <string name="four_star">O príncipe é tão bonito</string>
+
+    <string name="five_star_title">Eu te amo muito</string>
+    <string name="five_star">Vamos nos casar</string>
+
+    <string name="rate_us_0">Você ainda não avaliou!</string>
+    <string name="rate">Avaliar</string>
+    <string name="exit">Sair</string>
+    <string name="not_yet_rate">Por favor, selecione o número de estrelas</string>
+    <string name="have_rated">Obrigado por avaliar nosso aplicativo</string>
+    <string name="share">Compartilhar</string>
+    <string name="delete">Excluir</string>
+    <string name="download">Baixar</string>
+    <string name="view">Visualizar</string>
+    <string name="select_all">Selecionar tudo</string>
+    <string name="do_you_want_to_delete">Você quer excluir este item?</string>
+    <string name="yes">Sim</string>
+    <string name="no">Não</string>
+    <string name="wait_a_minute">Espere um minuto…</string>
+    <string name="done">Concluído</string>
+    <string name="reset">Redefinir</string>
+    <string name="do_you_want_to_reset">Você quer redefinir tudo?</string>
+    <string name="do_you_want_to_exit">Ainda não foi salvo, deseja sair?</string>
+    <string name="download_success">Download concluído com sucesso no álbum Finger Play</string>
+    <string name="loading">Carregando</string>
+    <string name="no_internet">Sem internet</string>
+    <string name="please_check_your_internet">Por favor, verifique sua internet</string>
+    <string name="please_select_an_image">Por favor, selecione uma imagem</string>
+    <string name="error">Erro</string>
+    <string name="an_error_occurred">Ocorreu um erro, tente novamente mais tarde.</string>
+    <string name="image_has_been_saved_successfully">Você criou um personagem com sucesso</string>
+    <string name="data_is_not_ready_please_try_again_later">Os dados não estão prontos, tente novamente mais tarde!</string>
+    <string name="an_error_occurred_2">Ocorreu um erro. Por favor, tente novamente mais tarde!</string>
+    <string name="save">Salvar</string>
+    <string name="are_you_sure_want_to_delete_this_item">Tem certeza de que deseja excluir este item?</string>
+    <string name="are_you_sure_want_to_delete_these_item">Tem certeza de que deseja excluir estes itens?</string>
+    <string name="downloading">Baixando...</string>
+    <string name="confirm">Confirmar</string>
+    <string name="successfully">Com sucesso</string>
+    <string name="gallery">Galeria</string>
+    <string name="the_app_need_read_storage_permission">O aplicativo precisa de permissão para ler o armazenamento.</string>
+    <string name="go_to_settings">Ir para Configurações</string>
+    <string name="download_failed_please_try_again_later">Falha no download, tente novamente mais tarde!</string>
+    <string name="save_failed_please_try_again">Falha ao salvar, tente novamente!</string>
+    <string name="delete_failed_please_try_again">Falha ao excluir, tente novamente!</string>
+    <string name="this_data_is_being_compressed_please_try_again_in_a_few_minutes">Esses dados estão sendo compactados, tente novamente em alguns minutos!</string>
+    <string name="please_fill_in_the_photo_in_the_frame">Por favor, preencha a foto no quadro</string>
+    <string name="category">Categoria</string>
+    <string name="you_don_t_have_any_character">Você não tem nenhum personagem</string>
+    <string name="delete_your_customize">Excluir sua personalização</string>
+    <string name="are_you_sure_you_want_to_delete_the_image">Tem certeza de que deseja excluir a imagem?</string>
+    <string name="haven_t_saved_it_yet_do_you_want_to_exit">Ainda não foi salvo, deseja sair?</string>
+    <string name="exit_your_customize">Sair da sua personalização</string>
+    <string name="change_your_whole_design_are_you_sure">Alterar todo o seu design, tem certeza?</string>
+    <string name="reset_your_customize">Redefinir sua personalização</string>
+    <string name="welcome_to_finger_play_game">Bem-vindo ao jogo Finger Play</string>
+    <string name="hot_viral">Viral quente</string>
+    <string name="finger_play">Finger Play</string>
+    <string name="favorite">Favorito</string>
+    <string name="winter_boy">Garoto de Inverno</string>
+    <string name="cute_baby_monkey">Macaco bebê fofo</string>
+    <string name="classy_cat">Gato elegante</string>
+    <string name="lazzy_bear">Urso preguiçoso</string>
+    <string name="happy_sheep">Ovelha feliz</string>
+    <string name="summer_kino">Kino de Verão</string>
+    <string name="human_finger">Dedo humano</string>
+    <string name="play">Jogar</string>
+    <string name="sharing_failed_please_try_again">Falha ao compartilhar, tente novamente!</string>
+    <string name="you_do_not_have_any_favorites_yet">Você ainda não tem nenhum favorito.</string>
+    <string name="back_to_home">Voltar para a página inicial</string>
+    <string name="go_to_the_next_level">Ir para o próximo nível?</string>
+    <string name="replay">Repetir</string>
+</resources>

@@ -1,0 +1,436 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/img_bg_app"
+    tools:context=".ui.finger_play.FingerPlayActivity">
+
+    <!--    layoutActionBar-->
+    <FrameLayout
+        android:id="@+id/layoutActionBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <include
+            android:id="@+id/actionBar"
+            layout="@layout/layout_actionbar" />
+    </FrameLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="10dp"
+        android:paddingHorizontal="16dp"
+        android:scrollbars="none"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/layoutActionBar">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingBottom="10dp"
+            android:orientation="vertical">
+            <!--        btn0-->
+            <FrameLayout
+                android:id="@+id/btn0"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:adjustViewBounds="true"
+                    android:src="@drawable/img_finger_1" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:weightSum="10">
+
+                    <FrameLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="6">
+
+                        <TextView
+                            android:id="@+id/tv0"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:fontFamily="@font/baloo_bhaijaan_regular"
+                            android:gravity="center"
+                            android:lineSpacingExtra="-26dp"
+                            android:text="@string/winter_boy"
+                            android:textColor="@color/black"
+                            android:textSize="40sp"
+                            android:translationX="2dp"
+                            android:translationY="2dp" />
+
+                        <TextView
+                            android:id="@+id/stv0"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:fontFamily="@font/baloo_bhaijaan_regular"
+                            android:gravity="center"
+                            android:lineSpacingExtra="-26dp"
+                            android:text="@string/winter_boy"
+                            android:textColor="@color/white"
+                            android:textSize="40sp"
+                            app:strokeColor="@color/black"
+                            app:strokeJoinStyle="miter"
+                            app:strokeMiter="5dp"
+                            app:strokeWidth="1dp" />
+                    </FrameLayout>
+                </LinearLayout>
+            </FrameLayout>
+
+            <!--        btn1-->
+            <FrameLayout
+                android:id="@+id/btn1"
+                android:layout_marginTop="8dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:adjustViewBounds="true"
+                    android:src="@drawable/img_finger_2" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:weightSum="10">
+
+                    <Space
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="3"/>
+                    <FrameLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="7">
+
+                        <TextView
+                            android:id="@+id/tv1"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:fontFamily="@font/baloo_bhaijaan_regular"
+                            android:gravity="center"
+                            android:lineSpacingExtra="-26dp"
+                            android:text="@string/cute_baby_monkey"
+                            android:textColor="@color/black"
+                            android:textSize="40sp"
+                            android:translationX="2dp"
+                            android:translationY="2dp" />
+
+                        <TextView
+                            android:id="@+id/stv1"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:fontFamily="@font/baloo_bhaijaan_regular"
+                            android:gravity="center"
+                            android:lineSpacingExtra="-26dp"
+                            android:text="@string/cute_baby_monkey"
+                            android:textColor="@color/white"
+                            android:textSize="40sp"
+                            app:strokeColor="@color/black"
+                            app:strokeJoinStyle="miter"
+                            app:strokeMiter="5dp"
+                            app:strokeWidth="1dp" />
+                    </FrameLayout>
+                </LinearLayout>
+            </FrameLayout>
+
+            <!--        btn2-->
+            <FrameLayout
+                android:id="@+id/btn2"
+                android:layout_marginTop="8dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:adjustViewBounds="true"
+                    android:src="@drawable/img_finger_3" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:weightSum="10">
+                    <FrameLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="6">
+
+                        <TextView
+                            android:id="@+id/tv2"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:fontFamily="@font/baloo_bhaijaan_regular"
+                            android:gravity="center"
+                            android:lineSpacingExtra="-26dp"
+                            android:text="@string/classy_cat"
+                            android:textColor="@color/black"
+                            android:textSize="40sp"
+                            android:translationX="2dp"
+                            android:translationY="2dp" />
+
+                        <TextView
+                            android:id="@+id/stv2"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:fontFamily="@font/baloo_bhaijaan_regular"
+                            android:gravity="center"
+                            android:lineSpacingExtra="-26dp"
+                            android:text="@string/classy_cat"
+                            android:textColor="@color/white"
+                            android:textSize="40sp"
+                            app:strokeColor="@color/black"
+                            app:strokeJoinStyle="miter"
+                            app:strokeMiter="5dp"
+                            app:strokeWidth="1dp" />
+                    </FrameLayout>
+                </LinearLayout>
+            </FrameLayout>
+
+            <!--        btn3-->
+            <FrameLayout
+                android:id="@+id/btn3"
+                android:layout_marginTop="8dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:adjustViewBounds="true"
+                    android:src="@drawable/img_finger_4" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:weightSum="10">
+
+                    <Space
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="4"/>
+                    <FrameLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="6">
+
+                        <TextView
+                            android:id="@+id/tv3"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:fontFamily="@font/baloo_bhaijaan_regular"
+                            android:gravity="center"
+                            android:lineSpacingExtra="-26dp"
+                            android:text="@string/lazzy_bear"
+                            android:textColor="@color/black"
+                            android:paddingEnd="6dp"
+                            android:textSize="40sp"
+                            android:translationX="2dp"
+                            android:translationY="2dp" />
+
+                        <TextView
+                            android:id="@+id/stv3"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:fontFamily="@font/baloo_bhaijaan_regular"
+                            android:gravity="center"
+                            android:lineSpacingExtra="-26dp"
+                            android:paddingEnd="6dp"
+                            android:text="@string/lazzy_bear"
+                            android:textColor="@color/white"
+                            android:textSize="40sp"
+                            app:strokeColor="@color/black"
+                            app:strokeJoinStyle="miter"
+                            app:strokeMiter="5dp"
+                            app:strokeWidth="1dp" />
+                    </FrameLayout>
+                </LinearLayout>
+            </FrameLayout>
+
+            <!--        btn4-->
+            <FrameLayout
+                android:id="@+id/btn4"
+                android:layout_marginTop="8dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:adjustViewBounds="true"
+                    android:src="@drawable/img_finger_5" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:weightSum="10">
+                    <FrameLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="6">
+
+                        <TextView
+                            android:id="@+id/tv4"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:fontFamily="@font/baloo_bhaijaan_regular"
+                            android:gravity="center"
+                            android:lineSpacingExtra="-26dp"
+                            android:text="@string/happy_sheep"
+                            android:textColor="@color/black"
+                            android:textSize="40sp"
+                            android:translationX="2dp"
+                            android:translationY="2dp" />
+
+                        <TextView
+                            android:id="@+id/stv4"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:fontFamily="@font/baloo_bhaijaan_regular"
+                            android:gravity="center"
+                            android:lineSpacingExtra="-26dp"
+                            android:text="@string/happy_sheep"
+                            android:textColor="@color/white"
+                            android:textSize="40sp"
+                            app:strokeColor="@color/black"
+                            app:strokeJoinStyle="miter"
+                            app:strokeMiter="5dp"
+                            app:strokeWidth="1dp" />
+                    </FrameLayout>
+                </LinearLayout>
+            </FrameLayout>
+
+            <!--        btn5-->
+            <FrameLayout
+                android:id="@+id/btn5"
+                android:layout_marginTop="8dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:adjustViewBounds="true"
+                    android:src="@drawable/img_finger_6" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:weightSum="10">
+
+                    <Space
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="4"/>
+                    <FrameLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="6">
+
+                        <TextView
+                            android:id="@+id/tv5"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:fontFamily="@font/baloo_bhaijaan_regular"
+                            android:gravity="center"
+                            android:lineSpacingExtra="-26dp"
+                            android:text="@string/summer_kino"
+                            android:textColor="@color/black"
+                            android:textSize="40sp"
+                            android:translationX="2dp"
+                            android:translationY="2dp" />
+
+                        <TextView
+                            android:id="@+id/stv5"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:fontFamily="@font/baloo_bhaijaan_regular"
+                            android:gravity="center"
+                            android:lineSpacingExtra="-26dp"
+                            android:text="@string/summer_kino"
+                            android:textColor="@color/white"
+                            android:textSize="40sp"
+                            app:strokeColor="@color/black"
+                            app:strokeJoinStyle="miter"
+                            app:strokeMiter="5dp"
+                            app:strokeWidth="1dp" />
+                    </FrameLayout>
+                </LinearLayout>
+            </FrameLayout>
+
+            <!--        btn6-->
+            <FrameLayout
+                android:id="@+id/btn6"
+                android:layout_marginTop="8dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:adjustViewBounds="true"
+                    android:src="@drawable/img_finger_7" />
+
+                <TextView
+                    android:id="@+id/tv6"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_gravity="center"
+                    android:fontFamily="@font/baloo_bhaijaan_regular"
+                    android:gravity="center"
+                    android:lineSpacingExtra="-26dp"
+                    android:text="@string/human_finger"
+                    android:textColor="@color/black"
+                    android:textSize="40sp"
+                    android:translationX="2dp"
+                    android:translationY="2dp" />
+
+                <TextView
+                    android:id="@+id/stv6"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_gravity="center"
+                    android:fontFamily="@font/baloo_bhaijaan_regular"
+                    android:gravity="center"
+                    android:lineSpacingExtra="-26dp"
+                    android:text="@string/human_finger"
+                    android:textColor="@color/white"
+                    android:textSize="40sp"
+                    app:strokeColor="@color/black"
+                    app:strokeJoinStyle="miter"
+                    app:strokeMiter="5dp"
+                    app:strokeWidth="1dp" />
+            </FrameLayout>
+        </LinearLayout>
+
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

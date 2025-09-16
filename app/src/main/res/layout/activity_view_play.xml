@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/img_bg_app"
+    tools:context=".ui.view_play.ViewPlayActivity">
+
+    <!--    plVideo-->
+    <androidx.media3.ui.PlayerView
+        android:id="@+id/plVideo"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:resize_mode="zoom"
+        app:show_buffering="when_playing"
+        app:use_controller="false" />
+
+    <View
+        android:id="@+id/vDoubleClick"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!--    layoutActionBar-->
+    <FrameLayout
+        android:id="@+id/layoutActionBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <include
+            android:id="@+id/actionBar"
+            layout="@layout/layout_actionbar" />
+    </FrameLayout>
+
+
+
+    <!--    lnlBottom-->
+    <LinearLayout
+        android:id="@+id/lnlBottom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:orientation="vertical"
+        android:paddingHorizontal="16dp"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <!--    btnPlay-->
+        <FrameLayout
+            android:id="@+id/btnPlay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/bg_100_stroke_2_purple_solid_purple"
+            app:layout_constraintBottom_toTopOf="@+id/lnlBottom">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_gravity="top"
+                    android:layout_marginTop="12dp"
+                    android:src="@drawable/ic_one_blink" />
+
+                <FrameLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginVertical="8dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/baloo_bhaijaan_regular"
+                        android:paddingHorizontal="4dp"
+                        android:text="@string/play"
+                        android:textColor="@color/blue_69"
+                        android:textSize="24sp"
+                        android:translationX="2dp"
+                        android:translationY="2dp" />
+
+                    <TextView
+                        android:id="@+id/tvPlayGradient"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/baloo_bhaijaan_regular"
+                        android:paddingHorizontal="4dp"
+                        android:text="@string/play"
+                        android:textSize="24sp" />
+
+                    <com.lovecouple.avatar.maker.core.custom.text.StrokeTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/baloo_bhaijaan_regular"
+                        android:paddingHorizontal="4dp"
+                        android:text="@string/play"
+                        android:textColor="@color/transparent"
+                        android:textSize="24sp"
+                        app:strokeColor="@color/purple_7C"
+                        app:strokeJoinStyle="round"
+                        app:strokeMiter="5dp"
+                        app:strokeWidth="1.5dp" />
+                </FrameLayout>
+
+                <ImageView
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    android:layout_gravity="bottom"
+                    android:layout_marginBottom="12dp"
+                    android:src="@drawable/ic_two_blink" />
+            </LinearLayout>
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <!--        btnShare-->
+            <LinearLayout
+                android:id="@+id/btnShare"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/bg_100_stroke_2_purple_solid_purple"
+                android:gravity="center">
+
+                <ImageView
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:layout_marginHorizontal="10dp"
+                    android:src="@drawable/ic_share_purple" />
+
+                <!--            tvShare-->
+                <TextView
+                    android:id="@+id/tvShare"
+                    style="@style/single_marquee"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginVertical="12dp"
+                    android:layout_marginEnd="10dp"
+                    android:fontFamily="@font/baloo_bhaijaan_regular"
+                    android:text="@string/share"
+                    android:textColor="@color/purple_7C"
+                    android:textSize="16sp" />
+            </LinearLayout>
+
+            <!--        btnDownload-->
+            <LinearLayout
+                android:id="@+id/btnDownload"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@drawable/bg_100_stroke_2_purple_solid_purple"
+                android:gravity="center">
+
+                <ImageView
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:layout_marginHorizontal="10dp"
+                    android:src="@drawable/ic_download_purple" />
+
+                <!--            tvDownload-->
+                <TextView
+                    android:id="@+id/tvDownload"
+                    style="@style/single_marquee"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginVertical="12dp"
+                    android:layout_marginEnd="10dp"
+                    android:fontFamily="@font/baloo_bhaijaan_regular"
+                    android:text="@string/download"
+                    android:textColor="@color/purple_7C"
+                    android:textSize="16sp" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
